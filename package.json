@@ -1,0 +1,14 @@
+{
+  "name": "automaticon-docs",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --port 18903"
+  },
+  "devDependencies": {
+    "vitepress": "^1.5.0"
+  }
+}
